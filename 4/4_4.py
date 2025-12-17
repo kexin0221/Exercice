@@ -1,0 +1,11 @@
+import turtle as t
+t.setup(800, 400)
+t.penup()
+t.goto(-300, 0)
+t.pendown()
+t.goto(-100, 0)
+t.penup()
+t.goto(100, 0)
+t.pendown()
+t.goto(300, 0)
+t.done()
